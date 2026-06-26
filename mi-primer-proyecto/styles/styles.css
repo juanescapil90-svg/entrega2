@@ -1,0 +1,49 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --primary-color: #ebe5c1;
+    --secondart-color: #b8b189;
+    --bg-light:        #f8f3d8;
+}    
+
+body {
+    background-color: var(--bg-light);
+    font-family: sans-serif;
+    font-family: montserrat;
+}
+
+header {
+    background-image: url(../assets/logo-jie2.png);
+    background: linear-gradient(90deg,
+    var(--primary-color),
+    var(--secondart-color));
+    color: #faebd7;
+    padding: 3rem;
+}
+
+header nav ul li {
+    list-style: none;
+}
+
+section {
+    background-color: #b8b18926;
+    margin: 1rem;
+    padding: 1rem;
+}
+
+figcaption {
+    font-size: 10px;
+}
+
+h1 {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+p {
+    font-size: 1rem;
+    font-weight: 400;
+}
